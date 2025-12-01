@@ -36,13 +36,18 @@ A simple and efficient **task management app** built with **Flutter**, designed 
 
 Here are the main app screens:
 
-| 🏠 Home Screen | 🗂️ Category Screen | ➕ Add Task Screen |
-|:----------------:|:------------------:|:------------------:|
-| ![Home](assets/home.png) | ![Category](assets/category.png) | ![Add Task](assets/add%20task.png) |
+| Home Before Add | Home After Add | Add Category |
+|---|---|---|
+| <img src="assets/images/home_before_add.png" width="250"/> | <img src="assets/images/home_after_add.png" width="250"/> | <img src="assets/images/add_category.png" width="250"/> |
 
-| 📋 Tasks Screen | 🗑️ Delete Task Example | 📊 Report Page |
-|:----------------:|:-----------------------:|:----------------:|
-| ![Tasks](assets/tasks.png) | ![Delete](assets/delete.png) | ![Report](assets/report.png) |
+| Add Task | Add Task to Category | Tasks View |
+|---|---|---|
+| <img src="assets/images/add_task.png" width="250"/> | <img src="assets/images/add_task_to_category.png" width="250"/> | <img src="assets/images/tasks_view.png" width="250"/> |
+
+| Today Tasks | Delete | Report View |
+|---|---|---|
+| <img src="assets/images/today_tasks.png" width="250"/> | <img src="assets/images/delete.png" width="250"/> | <img src="assets/images/report_view.png" width="250"/> |
+
 
 
 ## 🚀 Getting Started
@@ -51,4 +56,4 @@ Follow these steps to run the project locally:
 
 ### 1. Clone the repository
 ```bash
-git clone https://github.com/mahmoud123asd/toDoApp.git
+git clone https://github.com/ME-ElSayed/To_DoApp.git
